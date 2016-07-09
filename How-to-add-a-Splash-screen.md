@@ -11,7 +11,7 @@ To add a **Splash Screen** in Android app, first create a **full-screen Activity
         }
     };
 
-After create the Handler class object then schedule message to thread's queue to execute the after some point of time in future. If so, we can schedule a time to make delay for sometime (in milliseconds) to navigate to home activity. 
+After create the Handler class object schedule message to thread's queue to execute the handler function for some point of time in future. If so, we can schedule a time to make delay for sometime (in milliseconds) to navigate to home activity. 
 
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -21,4 +21,6 @@ After create the Handler class object then schedule message to thread's queue to
         mHandler.sendEmptyMessageDelayed(1, 3000);
     }
 
-the above code sending an empty message to Handler function code, that code will execute after 3000 milliseconds. 
+the above code sending an empty message Handler message queue and execute the handler function code after the time mentioned as milliseconds. 
+
+When posting or sending to a Handler, you can either allow the item to be processed as soon as the message queue is ready to do so, or specify a delay before it gets processed or absolute time for it to be processed. The latter two allow you to implement timeouts, ticks, and other timing-based behavior.
