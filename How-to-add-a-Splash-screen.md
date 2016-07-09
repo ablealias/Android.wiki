@@ -1,4 +1,4 @@
-To add a **Splash Screen** in Android app, first create an **full-screen Activity**, then create a **Handler** class object as follows,
+To add a **Splash Screen** in Android app, first create a **full-screen Activity**, then create a **Handler** class object as follows,
 
     Handler mHandler = new Handler() {
         @Override
